@@ -1,0 +1,1 @@
+Window 그리기 등에 관련된 OpenGL 관련 TroubleShooting을 공유하는 wiki 페이지입니다.
